@@ -428,7 +428,7 @@ minimax_h3_lms_v1.0_r64.safetensors
 
 ## MiniMax H3 / ComfyUI 前置条件
 
-当前内置工作流来自 Nana 已验收的 MiniMax H3 T8 工作流栈。你的 ComfyUI 需要安装兼容的 H3 / T8 自定义节点，并能识别代码中使用的节点类型。
+当前内置工作流的原始工作流与技术方案均来源于 **T8 老师（T8mars）**，Nana 负责导演台集成及本地适配。感谢 T8 老师！原项目：https://github.com/T8mars/comfyui-minimax-h3-audio-T8 。你的 ComfyUI 需要安装兼容的 H3 / T8 自定义节点，并能识别代码中使用的节点类型。
 
 当前主要模型文件名：
 
@@ -588,3 +588,8 @@ This standalone edition exposes a provider-neutral integration surface without d
 CLI adapters receive the request JSON in `NANA_ADAPTER_PAYLOAD`. HTTP adapters receive a JSON POST and can use a Bearer token configured with the matching `*_API_KEY`.
 
 The packaged H3 catalog contains four public tiers: **极速预览 480P**, **极速高清**, **均衡高清**, and **战斗动态**. Historical `standard / best_dynamic / ultra_refine` values are accepted only as migration aliases and are not presented as new presets.
+
+## T8 老师工作流与新增20秒实验模板
+
+最近接入的20秒文武低档、Hybrid + Motion Repair V2 + VBVR 模板现已开源。所有五套模板统一来源、许可证和适配说明见 [工作流目录](workflows/README.md)。20秒模板为独立实验资源，尚未接入本开源应用的自动执行；旧15秒系列保持不变。
+
